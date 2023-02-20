@@ -1,1 +1,2 @@
-Welcome to the mental-health-helper wiki!
+# Welcome to the mental-health-helper wiki!
+
