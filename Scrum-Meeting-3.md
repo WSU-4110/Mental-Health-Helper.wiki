@@ -4,14 +4,14 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I finished working on the contact us feature and the journal typing feature.
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I will work on completing the About Us page.
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
