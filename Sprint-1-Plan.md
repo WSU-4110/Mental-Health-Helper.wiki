@@ -8,4 +8,5 @@ I worked on the About Us Page mainly.
 
 ## Joseph
 
-## Taraque    
+## Taraque  
+I worked on the Journal Page mostly.
