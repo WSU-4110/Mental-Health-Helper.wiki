@@ -4,7 +4,7 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  I finished working on the contact us feature and the journal typing feature.
+**Amrita:**  I finished working on the contact us feature and the journal typing feature.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
