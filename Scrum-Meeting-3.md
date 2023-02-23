@@ -18,7 +18,7 @@
 
 ## Obstacles
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I don't have any obstacles for now, but I might start facing them as I start working more with PHP.
 **Farzana:**  
 **Joe:**  
 **Taraque:**   
