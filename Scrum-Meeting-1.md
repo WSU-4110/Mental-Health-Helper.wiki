@@ -4,21 +4,21 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I did my portion of the SRS Requirement worksheet and helped come up with some features.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I will set up my coding environment.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
 
 ## Obstacles
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I don't have any problems today.
 **Farzana:**  
 **Joe:**  
 **Taraque:**   
