@@ -7,11 +7,11 @@
 **Amrita:**  I did my portion of the SRS Requirement worksheet and helped come up with some features.  
 **Farzana:**  
 **Joe:**  
-**Taraque:**  
+**Taraque:** I did my portion of the SRS assignment worksheet and talk about some new features that we going to used.
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:**  I will set up my coding environment.  
+**Amrita:** I will set up my coding environment.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
@@ -21,4 +21,4 @@
 **Amrita:**  I don't have any problems today.
 **Farzana:**  
 **Joe:**  
-**Taraque:**   
+**Taraque:** I don't have any problem for today.
