@@ -2,6 +2,7 @@
 ## Tasnhuba  
 
 ## Amrita  
+I worked on the About Us Page mainly.
 
 ## Farzana  
 
