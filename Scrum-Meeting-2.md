@@ -1,5 +1,5 @@
 # Date
-**Febuary 9, 2023**
+**February 9, 2023**
 
 # Discussion
 ## Previously Completed
