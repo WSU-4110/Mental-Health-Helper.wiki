@@ -15,6 +15,7 @@
 **Amrita:** I will set up my coding environment.  
 **Farzana:**  
 **Joe:**  I will get an idea of how we want the UI to look and start to plan it out
+
 **Taraque:**  
 
 ## Obstacles
@@ -22,4 +23,5 @@
 **Amrita:**  I don't have any problems today.
 **Farzana:**  
 **Joe:**  I don't have any problems today.
+
 **Taraque:** I don't have any problem for today.
