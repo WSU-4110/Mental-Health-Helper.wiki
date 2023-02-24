@@ -12,7 +12,8 @@
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:**  I will choose which feature I want to work on and start working on it.  
+**Amrita:**  I will choose which feature I want to work on and start working on it.
+  
 **Farzana:**  
 **Joe:**  I will choose the feature that I am going to work on. 
 
@@ -23,4 +24,5 @@
 **Amrita:**  I don't have any questions today.
 **Farzana:**  
 **Joe:**  I do not have any problems today.
+
 **Taraque:**   
