@@ -4,10 +4,9 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  I had set up my coding environment.  
+**Amrita:** I had set up my coding environment.  
 **Farzana:**  
-**Joe:**  Helped get an idea of how we wanted the page layout to be. 
-
+**Joe:** Helped get an idea of how we wanted the page layout to be. 
 **Taraque:**  
 
 ## To-Be Completed
