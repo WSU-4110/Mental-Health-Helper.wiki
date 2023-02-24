@@ -7,11 +7,13 @@
 **Amrita:**  I finished working on the contact us feature and the journal typing feature.  
 **Farzana:**  
 **Joe:**  I completed the first version of the mood quiz and completed the quote of the day feature on the home page.
+
 **Taraque:** I completed the timer part then combine with journal typing feature.
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:**  I will work on completing the About Us page.
+
 **Farzana:**  
 **Joe:**  I will continue to work on the mood quiz to get an result when the user submits the quiz
 **Taraque:** I will work on my Timer Journal typing feature part and get the result of when you reset it shouldn't reset the whole time.  
@@ -21,4 +23,5 @@
 **Amrita:**  I don't have any obstacles for now, but I might start facing them as I start working more with PHP.
 **Farzana:**  
 **Joe:**  The only problem I am having is figuring out how to get the results to work for the mood quiz. 
+
 **Taraque:** I don't have any problems for now.
