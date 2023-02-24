@@ -6,19 +6,19 @@
 **Tasnhuba:**  
 **Amrita:**  I finished working on the contact us feature and the journal typing feature.  
 **Farzana:**  
-**Joe:**  
+**Joe:**  I completed the first version of the mood quiz and completed the quote of the day feature on the home page.
 **Taraque:**  
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:**  I will work on completing the About Us page.
 **Farzana:**  
-**Joe:**  
+**Joe:**  I will continue to work on the mood quiz to get an result when the user submits the quiz
 **Taraque:**  
 
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**  I don't have any obstacles for now, but I might start facing them as I start working more with PHP.
 **Farzana:**  
-**Joe:**  
+**Joe:**  The only problem I am having is figuring out how to get the results to work for the mood quiz. 
 **Taraque:**   
