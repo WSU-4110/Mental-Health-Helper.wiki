@@ -7,6 +7,7 @@
 **Amrita:** I had set up my coding environment.  
 **Farzana:**  
 **Joe:** Helped get an idea of how we wanted the page layout to be. 
+
 **Taraque:** I will get an idea of how to set the timer for journal. 
 
 ## To-Be Completed
