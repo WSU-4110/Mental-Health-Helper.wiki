@@ -16,7 +16,7 @@
 **Farzana:**  
 **Joe:**  I will get an idea of how we want the UI to look and start to plan it out
 
-**Taraque:** I will get an idea of how to set the timer.
+**Taraque:** I will get an idea of how to set the timer for journal.
 
 ## Obstacles
 **Tasnhuba:**  
