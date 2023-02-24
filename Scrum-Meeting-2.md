@@ -23,4 +23,5 @@
 **Amrita:**  I don't have any questions today.
 **Farzana:**  
 **Joe:**  I do not have any problems today.
+
 **Taraque:** I dont have any questions today.
