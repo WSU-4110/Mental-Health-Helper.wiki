@@ -14,6 +14,7 @@
 **Amrita:**  I will choose which feature I want to work on and start working on it.  
 **Farzana:**  
 **Joe:**  I will choose the feature that I am going to work on.
+
 **Taraque:**  
 
 ## Obstacles
