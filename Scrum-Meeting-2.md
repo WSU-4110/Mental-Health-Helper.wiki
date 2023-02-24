@@ -7,6 +7,7 @@
 **Amrita:**  I had set up my coding environment.  
 **Farzana:**  
 **Joe:**  Helped get an idea of how we wanted the page layout to be. 
+
 **Taraque:**  
 
 ## To-Be Completed
@@ -14,6 +15,7 @@
 **Amrita:**  I will choose which feature I want to work on and start working on it.  
 **Farzana:**  
 **Joe:**  I will choose the feature that I am going to work on. 
+
 **Taraque:**  
 
 ## Obstacles
