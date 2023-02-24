@@ -7,6 +7,7 @@
 **Amrita:**  I did my portion of the SRS Requirement worksheet and helped come up with some features.  
 **Farzana:**  
 **Joe:**  I completed my portion of the SRS assignment and helped decide on some of the features. 
+
 **Taraque:** I did my portion of the SRS assignment worksheet and talk about some new features that we going to used.
 
 ## To-Be Completed
