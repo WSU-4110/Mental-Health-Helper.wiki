@@ -20,5 +20,5 @@
 **Tasnhuba:**  
 **Amrita:**  I don't have any questions today.
 **Farzana:**  
-**Joe:**  
+**Joe:**  I do not have any problems today.
 **Taraque:**   
