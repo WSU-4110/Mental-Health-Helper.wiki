@@ -1,4 +1,9 @@
 # Tasks Completed
+* Overall website overview
 
 
-# Tasks In Progress
+# Tasks In Progress/To Be Completed
+* Doctor-Patient Portal
+* Community Interaction Page
+* Journal Storage
+* Goals List
