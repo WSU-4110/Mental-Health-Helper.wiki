@@ -4,21 +4,21 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I thought of ideas for what we can start working on for Sprint 2.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  Start designing the goal tracker.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
 
 ## Obstacles
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I don't have any obstacles at the moment.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**   
