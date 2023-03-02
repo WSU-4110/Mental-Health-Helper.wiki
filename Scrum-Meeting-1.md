@@ -5,7 +5,7 @@
 ## Previously Completed
 **Tasnhuba:**  
 **Amrita:**  I did my portion of the SRS Requirement worksheet and helped come up with some features.  
-**Farzana:**  
+**Farzana:**  I helped the group decide which features we should implement into our project.
 **Joe:**  I completed my portion of the SRS assignment and helped decide on some of the features. 
 
 **Taraque:** I did my portion of the SRS assignment worksheet and talk about some new features that we going to used.
@@ -13,7 +13,7 @@
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:** I will set up my coding environment.  
-**Farzana:**  
+**Farzana:**  I will figure out which specific features I would like to work on.
 **Joe:**  I will get an idea of how we want the UI to look and start to plan it out
 
 **Taraque:** I will get an idea of how to set the timer for journal.
@@ -21,7 +21,7 @@
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**  I don't have any problems today.
-**Farzana:**  
+**Farzana:**  I don't have any problems today.
 **Joe:**  I don't have any problems today.
 
 **Taraque:** I don't have any problem for today.
