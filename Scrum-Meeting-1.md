@@ -3,7 +3,7 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  
+**Tasnhuba:**  I created the meeting and helped decide on the features. I then did my part of the SRS assignment.
 **Amrita:**  I did my portion of the SRS Requirement worksheet and helped come up with some features.  
 **Farzana:**  I helped the group decide which features we should implement into our project.  
 **Joe:**  I completed my portion of the SRS assignment and helped decide on some of the features. 
@@ -11,7 +11,7 @@
 **Taraque:** I did my portion of the SRS assignment worksheet and talk about some new features that we going to used.
 
 ## To-Be Completed
-**Tasnhuba:**  
+**Tasnhuba:**  I will create another meeting, 
 **Amrita:** I will set up my coding environment.  
 **Farzana:**  I will figure out which specific features I would like to work on.  
 **Joe:**  I will get an idea of how we want the UI to look and start to plan it out
