@@ -6,7 +6,7 @@
 **Tasnhuba:**  
 **Amrita:**  I thought of ideas for what we can start working on for Sprint 2.  
 **Farzana:**  
-**Joe:**  Decided which part I will be working on for Sprint 2.
+**Joe:**  Decided which part I will be working on for Sprint 2. 
 **Taraque:**  
 
 ## To-Be Completed
