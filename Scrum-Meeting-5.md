@@ -7,6 +7,7 @@
 **Amrita:**   
 **Farzana:**  
 **Joe:**  Worked on Results for Mood Quiz
+
 **Taraque:**  
 
 ## To-Be Completed
@@ -14,6 +15,7 @@
 **Amrita:** 
 **Farzana:**  
 **Joe:**  Improving the results page and Saving results
+
 **Taraque:**  
 
 ## Obstacles
@@ -21,4 +23,5 @@
 **Amrita:**   
 **Farzana:**  
 **Joe:**  No obstacles at this time
+
 **Taraque:**   
