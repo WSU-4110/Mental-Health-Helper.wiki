@@ -6,8 +6,7 @@
 **Tasnhuba:**  
 **Amrita:** I had set up my coding environment.  
 **Farzana:**  I set up my coding environment and decided on doing the Helpful Links page  
-**Joe:** Helped get an idea of how we wanted the page layout to be. 
-
+**Joe:** Helped get an idea of how we wanted the page layout to be.   
 **Taraque:** I will get an idea of how to set the timer for journal. 
 
 ## To-Be Completed
