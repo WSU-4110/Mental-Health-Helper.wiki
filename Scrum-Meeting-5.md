@@ -18,7 +18,7 @@
 
 ## Obstacles
 **Tasnhuba:**  
-**Amrita:**
-**Farzana:**
+**Amrita:**   
+**Farzana:**   
 **Joe:**  No obstacles at this time    
 **Taraque:**   
