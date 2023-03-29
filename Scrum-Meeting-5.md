@@ -12,18 +12,15 @@
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:** 
-
+**Amrita:**
 **Farzana:**  
 **Joe:**  Improving the results page and Saving results
-
 **Taraque:**  
 
 ## Obstacles
 **Tasnhuba:**  
-**Amrita:**   
-
-**Farzana:**  
+**Amrita:**
+**Farzana:**
 **Joe:**  No obstacles at this time
 
 **Taraque:**   
