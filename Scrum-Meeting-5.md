@@ -13,6 +13,7 @@
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:** 
+
 **Farzana:**  
 **Joe:**  Improving the results page and Saving results
 
@@ -21,6 +22,7 @@
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**   
+
 **Farzana:**  
 **Joe:**  No obstacles at this time
 
