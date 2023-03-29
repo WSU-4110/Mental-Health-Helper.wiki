@@ -6,19 +6,19 @@
 **Tasnhuba:**  
 **Amrita:**  I thought of ideas for what we can start working on for Sprint 2.  
 **Farzana:**  
-**Joe:**  Decided which part I will be working on for Sprint 2. 
+**Joe:**  Decided which part I will be working on for Sprint 2.   
 **Taraque:**  
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:**  Start designing the goal tracker.  
 **Farzana:**  
-**Joe:**  Continue to work on getting the results page for the quiz
+**Joe:**  Continue to work on getting the results page for the quiz  
 **Taraque:**  
 
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**  I don't have any obstacles at the moment.  
 **Farzana:**  
-**Joe:**  Having some difficulties getting results for the mood quiz
+**Joe:**  Having some difficulties getting results for the mood quiz  
 **Taraque:**   
