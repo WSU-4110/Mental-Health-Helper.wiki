@@ -15,7 +15,7 @@
 **Amrita:**  I will work on completing the About Us page.
 
 **Farzana:** I will add more links and finish up creating the Helpful Links page.  
-**Joe:**  I will continue to work on the mood quiz to get an result when the user submits the quiz
+**Joe:**  I will continue to work on the mood quiz to get an result when the user submits the quiz    
 **Taraque:** I will work on my Timer Journal typing feature part and get the result of when you reset it shouldn't reset the whole time.  
 
 ## Obstacles
