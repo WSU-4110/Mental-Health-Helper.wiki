@@ -1,6 +1,6 @@
 # Member Assignments
 ## Tasnhuba  
-I worked on the home page.
+I worked on the home page and included the Quote of the Day.
 ## Amrita  
 I worked on the About Us Page mainly.
 
