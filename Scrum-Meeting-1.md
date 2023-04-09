@@ -15,16 +15,22 @@
 
 ## To-Be Completed
 **Tasnhuba:**  I will create another meeting with the team also begin to look at what feature I'm going to be working on.
+
 **Amrita:** I will set up my coding environment.  
-**Farzana:**  I will figure out which specific features I would like to work on.  
+
+**Farzana:**  I will figure out which specific features I would like to work on. 
+ 
 **Joe:**  I will get an idea of how we want the UI to look and start to plan it out
 
 **Taraque:** I will get an idea of how to set the timer for journal.
 
 ## Obstacles
 **Tasnhuba:**  I don't have any problems today. 
+
 **Amrita:**  I don't have any problems today.  
-**Farzana:**  I don't have any problems today.  
+
+**Farzana:**  I don't have any problems today. 
+ 
 **Joe:**  I don't have any problems today.
 
 **Taraque:** I don't have any problem for today.
