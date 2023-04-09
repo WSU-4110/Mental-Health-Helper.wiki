@@ -3,8 +3,7 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:** Allowed team members to choose which feature they want to work on. I also begin researching to get an idea of how to go about my chosen feature.
-
+**Tasnhuba:** Allowed team members to choose which feature they want to work on. I also begin researching to get an idea of how to go about my chosen feature.    
 **Amrita:** I had set up my coding environment.  
 **Farzana:**  I set up my coding environment and decided on doing the Helpful Links page  
 **Joe:** Helped get an idea of how we wanted the page layout to be.   
@@ -18,7 +17,7 @@
 **Taraque:** Chose the feature that I am going to work on.  
 
 ## Obstacles
-**Tasnhuba:** I don't have any obstacles today. 
+**Tasnhuba:** I don't have any obstacles today.    
 **Amrita:**  I don't have any questions today.  
 **Farzana:** I don't have any roadblocks today.  
 **Joe:**  I do not have any problems today.  
