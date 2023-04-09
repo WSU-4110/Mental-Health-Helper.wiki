@@ -19,6 +19,6 @@
 ## Obstacles
 **Tasnhuba:**  I don't have any problems today.     
 **Amrita:**  I don't have any problems today.  
-**Farzana:**  I don't have any problems today. 
-**Joe:**  I don't have any problems today.
-**Taraque:** I don't have any problem for today.
+**Farzana:**  I don't have any problems today.    
+**Joe:**  I don't have any problems today.   
+**Taraque:** I don't have any problem for today.   
