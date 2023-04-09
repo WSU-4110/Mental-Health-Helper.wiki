@@ -14,7 +14,7 @@
 **Taraque:** I did my portion of the SRS assignment worksheet and talk about some new features that we going to used.
 
 ## To-Be Completed
-**Tasnhuba:**  I will create another meeting with the team also begin to look at what feature I'm going to be working on.
+**Tasnhuba:**  I will create another meeting with the team also begin to look at what feature each of us should be working on.
 
 **Amrita:** I will set up my coding environment.  
 
@@ -22,7 +22,7 @@
  
 **Joe:**  I will get an idea of how we want the UI to look and start to plan it out
 
-**Taraque:** I will get an idea of how to set the timer for journal.
+**Taraque:** I will get an idea of what feature I would like to work on.
 
 ## Obstacles
 **Tasnhuba:**  I don't have any problems today. 
