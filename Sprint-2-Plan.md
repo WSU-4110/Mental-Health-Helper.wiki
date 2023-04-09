@@ -1,6 +1,6 @@
 # Member Assignments
 ## Tasnhuba  
-
+I worked on visual aspects of the register /login page. 
 ## Amrita  
 
 
