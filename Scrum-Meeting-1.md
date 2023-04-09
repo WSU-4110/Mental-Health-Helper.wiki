@@ -3,7 +3,8 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  I created the meeting and helped decide on the features. I then did my part of the SRS assignment.
+**Tasnhuba:**  I created the meeting and helped decide on the features. I then did my part of the SRS assignment. 
+
 **Amrita:**  I did my portion of the SRS Requirement worksheet and helped come up with some features.  
 **Farzana:**  I helped the group decide which features we should implement into our project.  
 **Joe:**  I completed my portion of the SRS assignment and helped decide on some of the features. 
