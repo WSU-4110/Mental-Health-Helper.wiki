@@ -1,6 +1,6 @@
 # Member Assignments
 ## Tasnhuba  
-
+I worked on the home page.
 ## Amrita  
 I worked on the About Us Page mainly.
 
