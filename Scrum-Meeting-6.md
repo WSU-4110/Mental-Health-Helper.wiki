@@ -7,14 +7,14 @@
 **Amrita:**      
 **Farzana:**  
 **Joe:**  Worked on Mood Quiz  
-**Taraque:**  I worked on submitting files.
+**Taraque:**  
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:**   
 **Farzana:**  
 **Joe:**  Adding additional results and improving the quiz    
-**Taraque:**  Improving the results page and Saving results
+**Taraque:**  
 
 ## Obstacles
 **Tasnhuba:**  
