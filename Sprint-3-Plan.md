@@ -1,14 +1,14 @@
 # Sprint Goals  
-Create the following pages with their respective features:  
+**Create the following pages with their respective features:**  
 * Discussion Page - This is where the users will be able to write an entry to add to the discussion. This entry will be available for anyone to see, whether or not the user is logged in. However, the user must be logged in to add a discussion entry.
   
-Edit the following pages/features:  
-* Goal Tracker 
-* Mood Quiz 
-* Resources Page 
-* Journal Page 
+**Edit the following pages/features:** 
+* Goal Tracker    
+* Mood Quiz    
+* Resources Page   
+* Journal Page    
 
-Other:
+**Other:**
 * Work on the visual aspects 
 * Make sure everything is able to store in database 
   
