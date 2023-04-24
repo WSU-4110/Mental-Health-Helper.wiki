@@ -1,24 +1,24 @@
 # Date
-**March 20, 2023**
+**March 2, 2023**
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  
-**Amrita:**      
+**Tasnhuba:**  I thought of features we need to finish and work on for Sprint 2. I also allowed the team to choose what they want/need to work on.    
+**Amrita:**  I thought of ideas for what we can start working on for Sprint 2.  
 **Farzana:**  
-**Joe:**  Worked on Results for Mood Quiz   
-**Taraque:**  I worked on submitting files.
+**Joe:**  Decided which part I will be working on for Sprint 2.   
+**Taraque:**  Thinking about which part I will be working for sprint 2.
 
 ## To-Be Completed
-**Tasnhuba:**  
-**Amrita:**   
+**Tasnhuba:**  I will work on the register/login page.
+**Amrita:**  Start designing the goal tracker.  
 **Farzana:**  
-**Joe:**  Improving the results page and Saving results    
-**Taraque:**  Improving the results page and Saving results
+**Joe:**  Continue to work on getting the results page for the quiz  
+**Taraque:**  Continuing to figure out how this journal page will look.
 
 ## Obstacles
-**Tasnhuba:**  
-**Amrita:**   
-**Farzana:**   
-**Joe:**  No obstacles at this time    
-**Taraque:**   I dont have any obstacles at this moment.
+**Tasnhuba:** I don't have any problems now, but I need to figure out how to store the user's information.    
+**Amrita:**  I don't have any obstacles at the moment.  
+**Farzana:**  
+**Joe:**  Having some difficulties getting results for the mood quiz  
+**Taraque:**   I don't have any obstacles for now.
