@@ -23,3 +23,4 @@ Worked on the result page for the Mood Quiz.
 I worked on the journal page to get result after submitting it.  
 
 # Work Plan  
+We will continue holding weekly meetings to check everyone's progress. We will also have weekly deadlines to make sure everything is getting something done every week. Everyone will be required to participate in code review before merging files into the main branch.
