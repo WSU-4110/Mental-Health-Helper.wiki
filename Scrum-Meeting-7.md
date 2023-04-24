@@ -7,18 +7,18 @@
 **Amrita:**  I finished writing the HTML code for the goal tracker and decided to use JavaScript.  
 **Farzana:**  
 **Joe:**  
-**Taraque:**  
+**Taraque:**  I finished writing the HTML code for starting button.
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:**  I need to finish writing the JavaScript code for the goal tracker.  
 **Farzana:**  
 **Joe:**  
-**Taraque:**  
+**Taraque:**  I need to figure out JavaScript code for timer.
 
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**  I am not facing problems now.  
 **Farzana:**   
 **Joe:**  
-**Taraque:**   
+**Taraque:**  Figuring out the code.
