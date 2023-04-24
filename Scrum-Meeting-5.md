@@ -12,7 +12,7 @@
 ## To-Be Completed
 **Tasnhuba:**  I will work on the register/login page.  
 **Amrita:**  Start working on the goal tracker.  
-**Farzana:**  Start working on creating a search bar for helpful links page.
+**Farzana:**  Start working on creating a search bar for helpful links page. 
 **Joe:**  Continue to work on getting the results page for the quiz.  
 **Taraque:**  Continuing to figure out how this journal page will look.
 
