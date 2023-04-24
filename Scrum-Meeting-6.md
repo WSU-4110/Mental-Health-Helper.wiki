@@ -4,7 +4,7 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  I looked up tutorials on how to create a goal tracker.
+**Amrita:**  I looked up tutorials on how to create a goal tracker.  
 **Farzana:**  
 **Joe:**  Worked on Mood Quiz  
 **Taraque:**  
