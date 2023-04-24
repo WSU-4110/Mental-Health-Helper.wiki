@@ -19,6 +19,7 @@ I will work on perfecting the goal tracker. I will also help with designing the 
 ## Amrita  
 I will work on everything related to the database - storing, retrieving, and displaying information using our database. I will also create the discussion page and set password requirements for user registration.  
 ## Farzana  
+I will work on styling the entire website and making sure that is user-friendly and responsive. I will fix members' code when needed. 
 
 ## Joseph
 Added more results to the Mood Quiz  
