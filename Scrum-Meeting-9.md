@@ -13,7 +13,7 @@
 **Tasnhuba:**  
 **Amrita:**  Start learning more about database.  
 **Farzana:**  Started styling website and make it more user-friendly.  
-**Joe:**    Work on the UI for the quiz
+**Joe:**    Work on the UI for the quiz   
 **Taraque:**  Trying to finish the last part of the project.
 
 ## Obstacles
