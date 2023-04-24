@@ -10,7 +10,7 @@
 **Taraque:**  I worked on submitting files.  
 
 ## To-Be Completed
-**Tasnhuba:**  I will planning for Sprint 2.      
+**Tasnhuba:**  I will start planning for Sprint 2.      
 **Amrita:**  Start thinking about features to work on for Sprint 2 and what we need to improve.  
 **Farzana:**  
 **Joe:**  
