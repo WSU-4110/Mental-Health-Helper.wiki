@@ -19,6 +19,6 @@
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**  I am not facing problems now.  
-**Farzana:**   I am not able to get the search bar to work completely. It seems to only work sometimes.
+**Farzana:**   I am not able to get the search bar to work completely. It seems to only work sometimes.  
 **Joe:**  
 **Taraque:**  Figuring out the code.
