@@ -8,7 +8,7 @@ Create the following pages with their respective features:
   
 # Member Assignments
 ## Tasnhuba  
-I worked on the home page and included the Quote of the Day.
+I worked on the home page and edited the Quote of the Day.
 ## Amrita  
 I worked on the About Us Page mainly.  
 ## Farzana  
