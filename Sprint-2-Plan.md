@@ -15,6 +15,7 @@ I worked on the register/login page.
 ## Amrita  
 I worked on creating a Goal Tracker for the main page.  
 ## Farzana  
+I worked on creating search bars for the resources page.
 
 ## Joseph
 Worked on the result page for the Mood Quiz.  
