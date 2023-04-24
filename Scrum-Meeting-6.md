@@ -14,7 +14,7 @@
 **Amrita:**  I started writing the HTML code for the goal tracker and asked teammates for suggestions when necessary.  
 **Farzana:**  
 **Joe:**  
-**Taraque:**  I started writing html and JavaScript code for the timer.
+**Taraque:**  I started writing html code for the timer.
 
 ## Obstacles
 **Tasnhuba:**  
