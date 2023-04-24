@@ -5,20 +5,20 @@
 ## Previously Completed
 **Tasnhuba:**  
 **Amrita:** I made sure the features I worked on for the website runs properly.  
-**Farzana:**  
+**Farzana:**  Finished styling website and made it responsive.   
 **Joe:**  Worked on Mood Quiz  
 **Taraque:**  I made sure the features that I worked on runs perfectly.
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:** I need to double-check my code and our website once more and make sure our GitHub looks good.  
-**Farzana:**  
+**Farzana:**  Make sure that the code is properly working on everyone's computer and is properly responsive  
 **Joe:**  Adding additional results and improving the quiz    
 **Taraque:**  Testing out how my timer working.
 
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:** I am not facing any obstacles right now.  
-**Farzana:**   
+**Farzana:**   No obstacles.  
 **Joe:**  No obstacles at this time    
 **Taraque:**   I dont have any obstacles at this moment.
