@@ -10,7 +10,7 @@
 **Taraque:**  Thinking about which part I will be working for sprint 2.
 
 ## To-Be Completed
-**Tasnhuba:**  I will work on the register/login page.
+**Tasnhuba:**  I will work on the register/login page.  
 **Amrita:**  Start designing the goal tracker.  
 **Farzana:**  
 **Joe:**  Continue to work on getting the results page for the quiz  
