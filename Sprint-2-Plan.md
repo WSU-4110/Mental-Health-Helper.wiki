@@ -11,7 +11,7 @@ Create the following features:
   
 # Member Assignments
 ## Tasnhuba  
-I worked on visual aspects of the register/login page.  
+I worked on the register/login page.  
 ## Amrita  
 I worked on creating a Goal Tracker for the main page.  
 ## Farzana  
