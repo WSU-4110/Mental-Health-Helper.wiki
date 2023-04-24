@@ -19,6 +19,6 @@
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**  I was a little confused if I should use Javascript or PHP to create the goal tracker.  
-**Farzana:** No obstacles.
+**Farzana:** No obstacles.  
 **Joe:**  
 **Taraque:**  I was kinda confused on how to set start button for the timer.
