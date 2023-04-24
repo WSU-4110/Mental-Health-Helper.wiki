@@ -13,7 +13,7 @@
 **Tasnhuba:**  I will start planning for Sprint 2.      
 **Amrita:**  Start thinking about features to work on for Sprint 2 and what we need to improve.  
 **Farzana:**  More links to add and helping with other features for website.  
-**Joe:**  
+**Joe:**  Continue to work on results 
 **Taraque:**  
 
 ## Obstacles
