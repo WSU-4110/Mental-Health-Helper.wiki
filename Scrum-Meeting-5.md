@@ -11,7 +11,7 @@
 
 ## To-Be Completed
 **Tasnhuba:**  I will work on the register/login page.  
-**Amrita:**  Start designing the goal tracker.  
+**Amrita:**  Start working on the goal tracker.  
 **Farzana:**  
 **Joe:**  Continue to work on getting the results page for the quiz  
 **Taraque:**  Continuing to figure out how this journal page will look.
