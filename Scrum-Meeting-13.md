@@ -7,14 +7,14 @@
 **Amrita:** I made sure the features I worked on for the website runs properly.  
 **Farzana:**  
 **Joe:**  Worked on Mood Quiz  
-**Taraque:**  
+**Taraque:**  I made sure the features that I worked on runs perfectly.
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:** I need to double-check my code and our website once more and make sure our GitHub looks good.  
 **Farzana:**  
 **Joe:**  Adding additional results and improving the quiz    
-**Taraque:**  
+**Taraque:**  Testing out how my timer working.
 
 ## Obstacles
 **Tasnhuba:**  
