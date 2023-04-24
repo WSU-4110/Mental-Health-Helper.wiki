@@ -4,21 +4,21 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I worked on creating the goal tracker.  
 **Farzana:**  
 **Joe:**  Worked on Results for Mood Quiz  
 **Taraque:**  I worked on submitting files.  
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  Design the goal tracker using CSS.  
 **Farzana:**  
 **Joe:**  Improving the results page and Saving results  
-**Taraque:**  Improving the results page and Saving results
+**Taraque:**  Improving the results page and Saving results 
 
 Obstacles
 **Tasnhuba:**  
-**Amrita:**  
+**Amrita:**  I am not facing any obstacles right now.
 **Farzana:**  
 **Joe:**  No obstacles at this time  
 **Taraque:**  I dont have any obstacles at this moment.
