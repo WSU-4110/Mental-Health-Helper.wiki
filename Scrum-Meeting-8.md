@@ -4,7 +4,7 @@
 # Discussion
 ## Previously Completed
 **Tasnhuba:**  
-**Amrita:**  I worked on creating the goal tracker.  
+**Amrita:**  I worked on finishing the goal tracker.  
 **Farzana:**  
 **Joe:**  Worked on Results for Mood Quiz  
 **Taraque:**  I worked on submitting files.  
