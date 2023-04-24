@@ -3,14 +3,14 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  I finished making the home page appealing and began working on the Quote of the Day feature.   
+**Tasnhuba:**  I finished making the home page  
 **Amrita:**  I finished working on the contact us feature and the journal typing feature.  
 **Farzana:** I finished working on the bulk of the Helpful Links page.  
 **Joe:**  I completed the first version of the mood quiz and completed the quote of the day feature on the home page.   
 **Taraque:** I completed the timer part then combine with journal typing feature.
 
 ## To-Be Completed
-**Tasnhuba:**  I will finish working on the Quote of the Day feature and add more quotes as well.  
+**Tasnhuba:**  I will work on the Quote of the Day feature. 
 **Amrita:**  I will work on completing the About Us page.   
 **Farzana:** I will add more links and finish up creating the Helpful Links page.  
 **Joe:**  I will continue to work on the mood quiz to get a result when the user submits the quiz.      
