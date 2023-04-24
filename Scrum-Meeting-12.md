@@ -7,14 +7,14 @@
 **Amrita:** I got all of the appropriate information to store in the database, including the registration, login, journal, and goal tracker information. I also worked on PHP code that retrieves information from the database and displays them when necessary.  
 **Farzana:**  
 **Joe:**  Worked on Mood Quiz  
-**Taraque:**  
+**Taraque:**  Finishing up my starting button timer.
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:** I want to add a small discussion page that allows users to submit entries and lets everyone log in. I also want to add some password restrictions for the registration page.  
 **Farzana:**  
 **Joe:**  Adding additional results and improving the quiz    
-**Taraque:**  
+**Taraque:**  Improving the starting button timer.
 
 ## Obstacles
 **Tasnhuba:**  
