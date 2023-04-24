@@ -1,24 +1,24 @@
 # Date
-**February 9, 2023**
+**April 24, 2023**
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:** Allowed team members to choose which feature they want to work on. I also begin researching to get an idea of how to go about my chosen feature.    
-**Amrita:** I had set up my coding environment.  
-**Farzana:**  I set up my coding environment and decided on doing the Helpful Links page  
-**Joe:** Helped get an idea of how we wanted the page layout to be.   
-**Taraque:** I will get an idea of how to set the timer for journal. 
+**Tasnhuba:**  
+**Amrita:** I made sure the features I worked on for the website runs properly.  
+**Farzana:**  
+**Joe:**  Worked on Mood Quiz  
+**Taraque:**  
 
 ## To-Be Completed
-**Tasnhuba:**  I will work on my the home page and Quote of the Day feature.       
-**Amrita:**  I will choose which feature I want to work on and start working on it.  
-**Farzana:**  I will begin to code for my feature.      
-**Joe:**  I will choose the feature that I am going to work on.  
-**Taraque:** Chose the feature that I am going to work on.  
+**Tasnhuba:**  
+**Amrita:** I need to double-check my code and our website once more and make sure our GitHub looks good.  
+**Farzana:**  
+**Joe:**  Adding additional results and improving the quiz    
+**Taraque:**  
 
 ## Obstacles
-**Tasnhuba:** I don't have any obstacles today.    
-**Amrita:**  I don't have any questions today.  
-**Farzana:** I don't have any roadblocks today.  
-**Joe:**  I do not have any problems today.  
-**Taraque:** I don't have any questions today.
+**Tasnhuba:**  
+**Amrita:** I am not facing any obstacles right now.  
+**Farzana:**   
+**Joe:**  No obstacles at this time    
+**Taraque:**   I dont have any obstacles at this moment.
