@@ -3,21 +3,21 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  
+**Tasnhuba:**  I finished the Quote of the Day feature 
 **Amrita:**  I added more information to the "About Us" page that describes the members and our mission.  
 **Farzana:**  
 **Joe:**  Worked on Results for Mood Quiz  
 **Taraque:**  I worked on submitting files.  
 
 ## To-Be Completed
-**Tasnhuba:**  
+**Tasnhuba:**  I will planning for Sprint 2
 **Amrita:**  Start thinking about features to work on for Sprint 2 and what we need to improve.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
 
 ## Obstacles
-**Tasnhuba:**  
+**Tasnhuba:**  I don't have any obstacles.
 **Amrita:**  I don't have any obstacles currently.  
 **Farzana:**  
 **Joe:**  No obstacles at this time  
