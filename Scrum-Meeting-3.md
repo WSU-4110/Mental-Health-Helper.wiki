@@ -10,7 +10,7 @@
 **Taraque:** I completed the timer part then combine with journal typing feature.
 
 ## To-Be Completed
-**Tasnhuba:**  I will work on the Quote of the Day feature. 
+**Tasnhuba:**  I will work on the Quote of the Day feature.     
 **Amrita:**  I will work on completing the About Us page.   
 **Farzana:** I will add more links and finish up creating the Helpful Links page.  
 **Joe:**  I will continue to work on the mood quiz to get a result when the user submits the quiz.      
