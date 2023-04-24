@@ -16,7 +16,7 @@
 [Scrum Meeting 2 - Feb 9](https://github.com/WSU-4110/mental-health-helper/wiki/Scrum-Meeting-2)  
 [Scrum Meeting 3 - Feb 16](https://github.com/WSU-4110/mental-health-helper/wiki/Scrum-Meeting-3)  
 [Scrum Meeting 4 - Feb 20 (NEEDS UPDATES)]()  
-[Scrum Meeting 5 - Mar 2]()  
+[Scrum Meeting 5 - Mar 2](https://github.com/WSU-4110/mental-health-helper/wiki/Scrum-Meeting-4)  
 [Scrum Meeting 6 - Mar 6 (NEEDS UPDATES)]()  
 [Scrum Meeting 7 - Mar 13 (NEEDS UPDATES)]()  
 [Scrum Meeting 8 - Mar 20](https://github.com/WSU-4110/mental-health-helper/wiki/Scrum-Meeting-5)  
