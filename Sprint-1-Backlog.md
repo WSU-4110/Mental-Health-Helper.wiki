@@ -3,8 +3,7 @@
 
 
 # Tasks In Progress/To Be Completed
-* Doctor-Patient Portal
-* Community Interaction Page
+* Discussion Page
 * Journal Storage
 * Goals List
 * Results for mood quiz
