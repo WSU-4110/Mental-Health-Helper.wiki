@@ -6,7 +6,7 @@
 [Sprint 2 Plan](https://github.com/WSU-4110/mental-health-helper/wiki/Sprint-2-Plan)  
 [Sprint 3 Plan](https://github.com/WSU-4110/mental-health-helper/wiki/Sprint-3-Plan)  
 
-# Sprint Backlogs
+# Sprint Restrospective
 [Sprint 1 Backlog](https://github.com/WSU-4110/mental-health-helper/wiki/Sprint-1-Backlog)  
 [Sprint 2 Backlog](https://github.com/WSU-4110/mental-health-helper/wiki/Sprint-2-Backlog)  
 [Sprint 3 Backlog](https://github.com/WSU-4110/mental-health-helper/wiki/Sprint-3-Backlog)  
