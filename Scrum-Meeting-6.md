@@ -6,19 +6,19 @@
 **Tasnhuba:**  
 **Amrita:**  I looked up tutorials on how to create a goal tracker.  
 **Farzana:**  
-**Joe:**  Worked on Mood Quiz  
+**Joe:**  
 **Taraque:**  
 
 ## To-Be Completed
 **Tasnhuba:**  
 **Amrita:**  I started writing the actual code for the goal tracker and asked teammates for suggestions when necessary.  
 **Farzana:**  
-**Joe:**  Adding additional results and improving the quiz    
+**Joe:**  
 **Taraque:**  
 
 ## Obstacles
 **Tasnhuba:**  
 **Amrita:**  I was a little confused if I should use Javascript or PHP to create the goal tracker.  
 **Farzana:**   
-**Joe:**  No obstacles at this time    
-**Taraque:**   I dont have any obstacles at this moment.
+**Joe:**  
+**Taraque:**   
