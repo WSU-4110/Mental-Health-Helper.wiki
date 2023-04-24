@@ -11,7 +11,7 @@
 
 ## To-Be Completed
 **Tasnhuba:**  
-**Amrita:**  I started writing the actual code for the goal tracker and asked teammates for suggestions when necessary.  
+**Amrita:**  I started writing the HTML code for the goal tracker and asked teammates for suggestions when necessary.  
 **Farzana:**  
 **Joe:**  
 **Taraque:**  
