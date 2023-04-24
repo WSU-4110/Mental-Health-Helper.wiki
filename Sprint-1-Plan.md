@@ -19,4 +19,4 @@ I worked on Mood Quiz and Quote of the Day
 I worked on the Journal Page mostly.
 
 # Work Plan  
-We will meet at least once a week every week to go over everyone's progress. In these meetings, we will discuss questions or issues anyone is having and provide feedback on what each member has completed.
+We will meet at least once a week every week to go over everyone's progress. In these meetings, we will discuss questions or issues anyone is having and provide feedback on what each member has completed. We will also set weekly deadlines by which members must complete a certain part of their task, to ensure everyone is doing their part in a timely manner.
