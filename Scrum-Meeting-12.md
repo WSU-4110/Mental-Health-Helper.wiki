@@ -10,7 +10,7 @@
 **Taraque:**  Finishing up my starting button timer.
 
 ## To-Be Completed
-**Tasnhuba:**   I will test our website to find any mistakes or errors.     
+**Tasnhuba:**   I will help Farzana with styling and test our website to find any mistakes or errors.     
 **Amrita:** I want to add a small discussion page that allows users to submit entries and lets everyone log in. I also want to add some password restrictions for the registration page.  
 **Farzana:**  Style Mental Health Quiz page and style the doctors list more.   
 **Joe:**  Adding additional results and improving the quiz    
