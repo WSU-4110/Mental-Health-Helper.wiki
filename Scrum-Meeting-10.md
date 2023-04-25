@@ -17,7 +17,7 @@
 **Taraque:**  Connect the html and JavaScript code figure it out.
 
 ## Obstacles
-**Tasnhuba:**  No obstacles other than figuring out database.    
+**Tasnhuba:**  No obstacles.      
 **Amrita:**  I'm having some trouble with figuring out database because I am not very familiar with it.   
 **Farzana:**   No obstacles.  
 **Joe:**   No obstacles    
