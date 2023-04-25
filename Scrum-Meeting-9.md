@@ -3,7 +3,7 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  I am having a hard time with database, so I asked team for help.    
+**Tasnhuba:**  I did some researched on database but I am little confused so I asked the team.
 **Amrita:**  I thought about what we should finally work on for our last sprint.    
 **Farzana:**  Considered how to split up the work for sprint 3.  
 **Joe:**    Helped try and decide what needs to get done for sprint 3   
