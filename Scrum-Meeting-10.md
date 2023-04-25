@@ -3,7 +3,7 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  Amrita asked to me redo the html, css part of the goal tracker so I did.     
+**Tasnhuba:**  Amrita asked to me redo the html, css part of the goal tracker and improve it so I did.      
 **Amrita:**  I went over some resources and tutorials on database.      
 **Farzana:**  Started looking at members' styling issues and fixing them.  
 **Joe:**    Working on UI of the quiz   
