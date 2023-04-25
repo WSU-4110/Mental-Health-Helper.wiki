@@ -10,7 +10,7 @@
 **Taraque:**  I looked up on YouTube on how to create a timer.
 
 ## To-Be Completed
-**Tasnhuba:**  I began the html and css part of the login and will research how to store the information into database.         
+**Tasnhuba:**  I will began the html and css part of the login and registration page       
 **Amrita:**  I started writing the HTML code for the goal tracker and asked teammates for suggestions when necessary.  
 **Farzana:**  Create the search bar and add more doctors to the form.  
 **Joe:**   Kept working on results   
