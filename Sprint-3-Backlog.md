@@ -8,3 +8,4 @@
 - Styled website and made it more responsive.
 
 # Tasks In Progress
+- Need to confirm our GitHub repository is properly updated
