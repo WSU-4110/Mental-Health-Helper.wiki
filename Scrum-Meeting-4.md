@@ -17,7 +17,7 @@
 **Taraque:**  
 
 ## Obstacles
-**Tasnhuba:**  I don't have any obstacles.
+**Tasnhuba:**  I don't have any obstacles.  
 **Amrita:**  I don't have any obstacles currently.  
 **Farzana:**  No obstacles  
 **Joe:**  No obstacles at this time  
