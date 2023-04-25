@@ -3,14 +3,14 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  I am having a hard time with database, so I asked team for help. 
+**Tasnhuba:**  I am having a hard time with database, so I asked team for help.    
 **Amrita:**  I thought about what we should finally work on for our last sprint.    
 **Farzana:**  Considered how to split up the work for sprint 3.  
 **Joe:**    Helped try and decide what needs to get done for sprint 3   
 **Taraque:**  Trying t finish whatever leftover from sprint 2.
 
 ## To-Be Completed
-**Tasnhuba:**  I will do more research and work with Amrita. 
+**Tasnhuba:**  I will do more research and work with Amrita.     
 **Amrita:**  Start learning more about database.  
 **Farzana:**  Started styling website and make it more user-friendly.  
 **Joe:**    Work on the UI for the quiz   
