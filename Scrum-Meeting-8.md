@@ -16,7 +16,7 @@
 **Joe:**  Improving the results page and Saving results  
 **Taraque:**  Improving the results page and Saving results  
 
-##Obstacles  
+## Obstacles  
 **Tasnhuba:**  
 **Amrita:**  I am not facing any obstacles right now.
 **Farzana:**  No obstacles.  
