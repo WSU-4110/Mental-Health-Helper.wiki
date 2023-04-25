@@ -6,7 +6,7 @@
 **Tasnhuba:**  
 **Amrita:**  I finished writing the HTML code for the goal tracker and decided to use JavaScript.  
 **Farzana:**  I finished creating the search bar for the helpful links page.  
-**Joe:**   Able to get results for mood quiz
+**Joe:**   Able to get results for mood quiz  
 **Taraque:**  I finished writing the HTML code for starting button.
 
 ## To-Be Completed
