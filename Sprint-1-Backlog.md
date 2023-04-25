@@ -4,7 +4,8 @@
 
 
 # Tasks In Progress/To Be Completed
-* Discussion Page
-* Journal Storage
+* Registration and Login page 
+* Journal
 * Goals List
 * Results for mood quiz
+* Add more links and doctor info
