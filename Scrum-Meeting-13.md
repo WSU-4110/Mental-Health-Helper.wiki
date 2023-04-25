@@ -3,7 +3,7 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  I made an account and made sure my features and the other features worked properly.      
+**Tasnhuba:**  Helped finish styling. I also made an account and made sure my features and the other features worked properly.      
 **Amrita:** I made sure the features I worked on for the website runs properly.  
 **Farzana:**  Finished styling website and made it responsive.   
 **Joe:**  Worked on Mood Quiz  
