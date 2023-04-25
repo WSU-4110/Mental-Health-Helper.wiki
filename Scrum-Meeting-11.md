@@ -3,7 +3,7 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  I finished improving the goal tracker.
+**Tasnhuba:**  I finished improving the goal tracker.   
 **Amrita:** I created the tables for our website's database.  
 **Farzana:**  Created pop up messages on helpful links page, styled pages, added more doctors to helpful links page.  
 **Joe:**  Worked on Mood Quiz  
