@@ -17,7 +17,7 @@
 **Taraque:**  Testing out how my timer working.
 
 ## Obstacles
-**Tasnhuba:**  No obstacles. 
+**Tasnhuba:**  No obstacles.  
 **Amrita:** I am not facing any obstacles right now.  
 **Farzana:**   No obstacles.  
 **Joe:**  No obstacles at this time    
