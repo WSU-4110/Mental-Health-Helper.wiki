@@ -3,7 +3,7 @@
 
 # Discussion
 ## Previously Completed
-**Tasnhuba:**  
+**Tasnhuba:**  I finished the html and css part of the login and register page 
 **Amrita:**  I finished writing the HTML code for the goal tracker and decided to use JavaScript.  
 **Farzana:**  I finished creating the search bar for the helpful links page.  
 **Joe:**   Able to get results for mood quiz  
