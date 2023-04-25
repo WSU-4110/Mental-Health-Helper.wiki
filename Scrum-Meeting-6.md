@@ -17,7 +17,7 @@
 **Taraque:**  I started writing html code for the timer.
 
 ## Obstacles
-**Tasnhuba:**  No obstacles yet, but might be confused on doing database
+**Tasnhuba:**  No obstacles as of now.     
 **Amrita:**  I was a little confused if I should use Javascript or PHP to create the goal tracker.  
 **Farzana:** No obstacles.  
 **Joe:**   No obstacles  
