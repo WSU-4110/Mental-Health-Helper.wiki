@@ -27,3 +27,4 @@ Added more results to the Mood Quiz
 Added click to start timer.  
 
 # Work Plan  
+The weekly meetings and deadlines will continue. The deadlines will be more strict this sprint, especially because members' files are needed to start working on inserting PHP code in them for database implementation. We will test out to make sure all the functionalities that we want, work properly before the last presentation.
